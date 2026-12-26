@@ -15,7 +15,8 @@ I was born and raised in Patras, Greece, where I attended the 7th High School of
 
 <h2 class="section-label">Recent publications</h2>
 
-{% for post in site.publications reversed limit: 3 %}
+{% assign recent_publications = site.publications | sort: 'date' | reverse %}
+{% for post in recent_publications limit: 3 %}
   {% include archive-single.html compact=true %}
 {% endfor %}
 
