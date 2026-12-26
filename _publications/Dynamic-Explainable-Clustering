@@ -11,7 +11,7 @@ highlight: 'Spotlight Presentation'
 scholarurl: 'https://scholar.google.com/citations?view_op=view_citation&hl=en&user=3M4nr3MAAAAJ&sortby=pubdate&citation_for_view=3M4nr3MAAAAJ:YOwf2qJgpHMC'
 # Optional extras - uncomment and fill in any that apply; each one adds a link under the paper.
 # arxiv: 'https://arxiv.org/abs/XXXX.XXXXX'
-# paperurl: 'https://iliaspap.github.io/files/your-paper.pdf'
+paperurl: 'https://openreview.net/pdf?id=T1GXVrXJR4'
 # slidesurl: 'https://iliaspap.github.io/files/your-slides.pdf'
 # posterurl: 'https://iliaspap.github.io/files/your-poster.pdf'
 # codeurl: 'https://github.com/...'

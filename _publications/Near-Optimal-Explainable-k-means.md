@@ -12,7 +12,7 @@ to_appear: true   # shows "To appear in ..."; delete this line once the paper is
 # highlight: 'Spotlight Presentation'
 # arxiv: 'https://arxiv.org/abs/XXXX.XXXXX'
 # scholarurl: 'https://scholar.google.com/citations?view_op=view_citation&...'
-# paperurl: 'https://iliaspap.github.io/files/your-paper.pdf'
+paperurl: 'https://openreview.net/pdf?id=VPM3iJ2XSl'
 # slidesurl: 'https://iliaspap.github.io/files/your-slides.pdf'
 # posterurl: 'https://iliaspap.github.io/files/your-poster.pdf'
 # codeurl: 'https://github.com/...'
